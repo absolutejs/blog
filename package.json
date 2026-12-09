@@ -1,6 +1,6 @@
 {
   "name": "@absolutejs/blog",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "description": "Headless, typed blog publishing primitives for AbsoluteJS: post registries, reading metrics, SEO metadata, feeds, sitemap routes, Elysia endpoints, and React hooks without bundled UI.",
   "repository": {
     "type": "git",
@@ -14,7 +14,7 @@
   "module": "./dist/index.js",
   "types": "./dist/index.d.ts",
   "type": "module",
-  "license": "BSL-1.1",
+  "license": "BUSL-1.1",
   "author": "Alex Kahn",
   "publishConfig": {
     "access": "public"
